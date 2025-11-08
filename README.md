@@ -34,4 +34,17 @@ Cómo usarlo
 3. Elige la opción de menú que desees y sigue las instrucciones para obtener resultados.
 4. Puedes repetir opciones tantas veces como quieras; el programa solo termina cuando eliges la opción de salir.
 
+ Mejoras: 
+
+
+
+1.  gráfica
+   - Permitir la visualización de la gráfica de la función cuadrática , mostrando el vértice, las raíces y el eje de simetría si el usuario lo desea.
+
+
+3. Almacenamiento 
+   - Añadir una función que permita guardar los resultados y el historial de operaciones a un archivo de texto para su posterior revisión.
+
+   - Ofrecer la opción de resolver varias ecuaciones en una sola sesión sin reiniciar el programa.
+
 
